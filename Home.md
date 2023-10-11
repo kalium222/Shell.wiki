@@ -1,4 +1,4 @@
-# Wiki For Mumsh
+# Wiki For This Tiny Shell
 Hello! This is the wiki page for `mumsh`. It is a very simple C-written shell behaves like `bash`.
 
 ## Get Source Code
